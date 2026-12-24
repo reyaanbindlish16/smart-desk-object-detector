@@ -1,0 +1,20 @@
+Mouse
+Keyboard
+Laptop
+Book
+Pen
+Pencil Case
+Ruler
+Scissors
+Water Bottle
+Mobile Phone
+Headphones
+Calculator
+School Bag
+Glasses
+Watch
+Mug
+Remote
+Stapler
+Monitor
+Tablet
